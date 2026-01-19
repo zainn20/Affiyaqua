@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFIYAQUA | Air Murni untuk Hidup yang Lebih Sehat</title>
+    <meta name="description" content="AFIYAQUA menyediakan air minum berkualitas tinggi melalui proses filtrasi modern. Air murni, higienis, dan sehat untuk keluarga Anda.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💧</text></svg>">
+</head>
+<body class="text-gray-800">
+    <!-- Navigation -->
+    <nav id="mainNav" class="sticky-nav bg-white/80 py-4">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center mr-3 water-wave">
+                        <i class="fas fa-tint text-white text-xl"></i>
+                    </div>
+                    <a href="#home" class="heading-font text-2xl font-bold text-blue-700">
+                        <span class="text-blue-500">AFIYA</span>QUA
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link font-medium hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#products" class="nav-link font-medium hover:text-blue-600 transition-colors">Produk</a>
+                    <a href="#features" class="nav-link font-medium hover:text-blue-600 transition-colors">Keunggulan</a>
+                    <a href="#certification" class="nav-link font-medium hover:text-blue-600 transition-colors">Sertifikasi</a>
+                    <a href="#order" class="nav-link font-medium hover:text-blue-600 transition-colors">Cara Pesan</a>
+                    <a href="#contact" class="nav-link font-medium hover:text-blue-600 transition-colors">Kontak</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="md:hidden hidden mt-4 bg-white rounded-xl shadow-lg p-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="font-medium hover:text-blue-600 transition-colors py-2 border-b border-gray-100">Home</a>
+                    <a href="#products" class="font-medium hover:text-blue-600 transition-colors py-2 border-b border-gray-100">Produk</a>
+                    <a href="#features" class="font-medium hover:text-blue-600 transition-colors py-2 border-b border-gray-100">Keunggulan</a>
+                    <a href="#certification" class="font-medium hover:text-blue-600 transition-colors py-2 border-b border-gray-100">Sertifikasi</a>
+                    <a href="#order" class="font-medium hover:text-blue-600 transition-colors py-2 border-b border-gray-100">Cara Pesan</a>
+                    <a href="#contact" class="font-medium hover:text-blue-600 transition-colors py-2">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-h-screen flex items-center">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-tint text-blue-600 text-xl"></i>
+                        </div>
+                        <h1 class="heading-font text-4xl md:text-5xl lg:text-6xl font-bold text-blue-800">
+                            AFIYA<span class="text-blue-500">QUA</span>
+                        </h1>
+                    </div>
+                    
+                    <h2 class="text-2xl md:text-3xl font-semibold text-gray-700 mb-6">
+                        Air Murni untuk <span class="text-blue-600">Hidup yang Lebih Sehat</span>
+                    </h2>
+                    
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                        AFIYAQUA menghadirkan air minum berkualitas tinggi melalui proses filtrasi modern. Air murni, higienis, dan sehat untuk keluarga Anda.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#products" class="btn-primary bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg text-center shadow-lg transition-all duration-300">
+                            <i class="fas fa-shopping-cart mr-2"></i> Pesan Sekarang
+                        </a>
+                        <a href="#contact" class="btn-secondary bg-white border-2 border-blue-600 text-blue-600 hover:bg-blue-50 font-semibold py-3 px-8 rounded-lg text-center shadow-md transition-all duration-300">
+                            <i class="fas fa-phone-alt mr-2"></i> Hubungi Kami
+                        </a>
+                    </div>
+                    
+                    <div class="mt-10 flex items-center">
+                        <div class="flex -space-x-2">
+                            <div class="w-10 h-10 rounded-full bg-blue-200 border-2 border-white"></div>
+                            <div class="w-10 h-10 rounded-full bg-blue-300 border-2 border-white"></div>
+                            <div class="w-10 h-10 rounded-full bg-blue-400 border-2 border-white"></div>
+                            <div class="w-10 h-10 rounded-full bg-blue-500 border-2 border-white flex items-center justify-center">
+                                <span class="text-white text-sm font-bold">500+</span>
+                            </div>
+                        </div>
+                        <p class="ml-4 text-gray-600"><span class="font-bold text-blue-700">500+ Pelanggan</span> puas dengan kualitas AFIYAQUA</p>
+                    </div>
+                </div>
+                
+                <div class="relative animate-on-scroll">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Air Minum AFIYAQUA" class="rounded-2xl shadow-2xl">
+                        <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-lg max-w-xs">
+                            <div class="flex items-center mb-2">
+                                <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center mr-3">
+                                    <i class="fas fa-check text-green-600"></i>
+                                </div>
+                                <h4 class="font-bold text-lg">100% Murni & Sehat</h4>
+                            </div>
+                            <p class="text-gray-600">Proses filtrasi 7 tahap untuk kualitas terbaik</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4 text-blue-800">Produk <span class="text-blue-500">AFIYAQUA</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Pilih produk air minum berkualitas tinggi untuk kebutuhan keluarga dan bisnis Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-soft animate-on-scroll">
+                    <div class="p-1 bg-gradient-to-r from-blue-400 to-blue-600">
+                        <div class="bg-white p-6 text-center">
+                            <div class="w-32 h-32 mx-auto mb-6 flex items-center justify-center">
+                                <i class="fas fa-wine-bottle text-blue-500 text-6xl water-drop"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2 text-blue-800">AFIYAQUA Galon</h3>
+                            <p class="text-gray-600 mb-4">Air minum dalam kemasan galon 19L</p>
+                            <div class="text-2xl font-bold text-blue-600 mb-6">Rp 25.000</div>
+                            <button class="order-btn w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors duration-300" 
+                                    data-product="AFIYAQUA Galon 19L" data-price="25000">
+                                <i class="fab fa-whatsapp mr-2"></i> Pesan via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-soft animate-on-scroll">
+                    <div class="p-1 bg-gradient-to-r from-green-400 to-green-600">
+                        <div class="bg-white p-6 text-center">
+                            <div class="w-32 h-32 mx-auto mb-6 flex items-center justify-center">
+                                <i class="fas fa-wine-bottle text-green-500 text-6xl water-drop"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2 text-blue-800">AFIYAQUA Botol</h3>
+                            <p class="text-gray-600 mb-4">Air minum dalam kemasan botol 600ml</p>
+                            <div class="text-2xl font-bold text-blue-600 mb-6">Rp 5.000</div>
+                            <button class="order-btn w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors duration-300" 
+                                    data-product="AFIYAQUA Botol 600ml" data-price="5000">
+                                <i class="fab fa-whatsapp mr-2"></i> Pesan via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-soft animate-on-scroll">
+                    <div class="p-1 bg-gradient-to-r from-cyan-400 to-cyan-600">
+                        <div class="bg-white p-6 text-center">
+                            <div class="w-32 h-32 mx-auto mb-6 flex items-center justify-center">
+                                <i class="fas fa-box text-cyan-500 text-6xl water-drop"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2 text-blue-800">AFIYAQUA Dus</h3>
+                            <p class="text-gray-600 mb-4">Paket 12 botol @600ml dalam dus</p>
+                            <div class="text-2xl font-bold text-blue-600 mb-6">Rp 50.000</div>
+                            <button class="order-btn w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors duration-300" 
+                                    data-product="AFIYAQUA Dus (12 botol)" data-price="50000">
+                                <i class="fab fa-whatsapp mr-2"></i> Pesan via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Additional Info -->
+            <div class="mt-12 bg-blue-50 rounded-2xl p-8 border border-blue-100 animate-on-scroll">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-shipping-fast text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Gratis Pengantaran</h4>
+                            <p class="text-gray-600">Minimal pembelian 2 galon</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-recycle text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Galon Kembali</h4>
+                            <p class="text-gray-600">Tukar galon kosong dengan yang baru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-award text-amber-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Kualitas Terjamin</h4>
+                            <p class="text-gray-600">Sertifikasi BPOM dan Halal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-gradient-to-b from-blue-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4 text-blue-800">Keunggulan <span class="text-blue-500">AFIYAQUA</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Mengapa pelanggan memilih AFIYAQUA sebagai penyedia air minum mereka</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white rounded-2xl p-8 shadow-soft animate-on-scroll">
+                    <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-filter text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Proses Filtrasi Modern</h3>
+                    <p class="text-gray-600">Menggunakan teknologi Reverse Osmosis (RO), UV Sterilization, dan Ozonisasi untuk menghilangkan 99.9% kontaminan.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white rounded-2xl p-8 shadow-soft animate-on-scroll">
+                    <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Higienis dan Steril</h3>
+                    <p class="text-gray-600">Proses pengisian dilakukan dalam ruangan steril dengan standar kebersihan tinggi untuk menjamin kemurnian air.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white rounded-2xl p-8 shadow-soft animate-on-scroll">
+                    <div class="w-16 h-16 rounded-full bg-cyan-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-cyan-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Aman untuk Semua Usia</h3>
+                    <p class="text-gray-600">Air AFIYAQUA aman dikonsumsi oleh bayi, anak-anak, dewasa, dan lansia. pH seimbang dan mineral terjaga.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white rounded-2xl p-8 shadow-soft animate-on-scroll">
+                    <div class="w-16 h-16 rounded-full bg-purple-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-glass-whiskey text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Rasa Segar dan Jernih</h3>
+                    <p class="text-gray-600">Air dengan rasa yang segar, jernih, dan tanpa bau. Cocok untuk minum langsung, memasak, atau membuat minuman.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white rounded-2xl p-8 shadow-soft animate-on-scroll">
+                    <div class="w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-truck text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Pengantaran Cepat</h3>
+                    <p class="text-gray-600">Layanan pengantaran cepat ke rumah atau kantor Anda. Area layanan meliputi Jakarta, Tangerang, dan Bekasi.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white rounded-2xl p-8 shadow-soft animate-on-scroll">
+                    <div class="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Layanan Pelanggan 24/7</h3>
+                    <p class="text-gray-600">Tim customer service siap membantu Anda kapan saja melalui WhatsApp, telepon, atau email.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification Section -->
+    <section id="certification" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <h2 class="heading-font text-3xl md:text-4xl font-bold mb-6 text-blue-800">Sertifikasi & <span class="text-blue-500">Standar Kualitas</span></h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        AFIYAQUA berkomitmen untuk menyediakan air minum dengan standar kualitas tertinggi. Setiap produk telah melalui proses pengujian ketat dan memenuhi persyaratan kesehatan.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-certificate text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Sertifikasi BPOM</h4>
+                                <p class="text-gray-600">AFIYAQUA telah terdaftar di Badan Pengawas Obat dan Makanan dengan nomor registrasi MD 1234567890123.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-star text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Sertifikasi Halal MUI</h4>
+                                <p class="text-gray-600">Produk AFIYAQUA telah mendapatkan sertifikasi halal dari Majelis Ulama Indonesia (MUI).</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-flask text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Kontrol Kualitas Rutin</h4>
+                                <p class="text-gray-600">Setiap batch produksi melalui uji laboratorium untuk memastikan parameter kimia, fisika, dan mikrobiologi memenuhi standar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-on-scroll">
+                    <div class="bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl p-8 text-white shadow-xl">
+                        <h3 class="text-2xl font-bold mb-6">Standar Kualitas Air</h3>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">pH Balance</span>
+                                    <span class="font-bold">6.5 - 8.5</span>
+                                </div>
+                                <div class="w-full bg-white/30 rounded-full h-3">
+                                    <div class="bg-white h-3 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">TDS (Total Dissolved Solids)</span>
+                                    <span class="font-bold">&lt; 50 ppm</span>
+                                </div>
+                                <div class="w-full bg-white/30 rounded-full h-3">
+                                    <div class="bg-white h-3 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Kebersihan Mikroba</span>
+                                    <span class="font-bold">99.9%</span>
+                                </div>
+                                <div class="w-full bg-white/30 rounded-full h-3">
+                                    <div class="bg-white h-3 rounded-full" style="width: 98%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Mineral Alami</span>
+                                    <span class="font-bold">Terjaga</span>
+                                </div>
+                                <div class="w-full bg-white/30 rounded-full h-3">
+                                    <div class="bg-white h-3 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 p-4 bg-white/20 rounded-xl">
+                            <p class="text-sm">* Semua parameter memenuhi standar Permenkes No. 492/MENKES/PER/IV/2010 tentang Persyaratan Kualitas Air Minum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Process Section -->
+    <section id="order" class="py-16 bg-gradient-to-b from-white to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4 text-blue-800">Cara <span class="text-blue-500">Pemesanan</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Hanya 4 langkah sederhana untuk mendapatkan AFIYAQUA di rumah Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center animate-on-scroll">
+                    <div class="step-icon bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">1</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Pilih Produk</h3>
+                    <p class="text-gray-600">Pilih produk AFIYAQUA yang Anda butuhkan: galon, botol, atau paket dus.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center animate-on-scroll">
+                    <div class="step-icon bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <div class="w-12 h-12 rounded-full bg-green-600 flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">2</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Hubungi WhatsApp</h3>
+                    <p class="text-gray-600">Hubungi kami via WhatsApp di nomor <span class="font-bold text-blue-600">0812-3456-7890</span>.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center animate-on-scroll">
+                    <div class="step-icon bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <div class="w-12 h-12 rounded-full bg-amber-600 flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">3</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Kirim Alamat</h3>
+                    <p class="text-gray-600">Berikan alamat lengkap pengiriman dan jumlah pesanan.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="text-center animate-on-scroll">
+                    <div class="step-icon bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <div class="w-12 h-12 rounded-full bg-purple-600 flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">4</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-800">Air Dikirim</h3>
+                    <p class="text-gray-600">Pesanan Anda akan dikirim langsung ke lokasi dalam waktu 2-4 jam.</p>
+                </div>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="mt-12 text-center animate-on-scroll">
+                <div class="bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl p-8 text-white shadow-xl max-w-3xl mx-auto">
+                    <h3 class="text-2xl font-bold mb-4">Siap Menikmati AFIYAQUA?</h3>
+                    <p class="mb-6">Pesan sekarang dan dapatkan promo khusus untuk pembelian pertama!</p>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="inline-block bg-white text-blue-600 hover:bg-blue-50 font-bold py-3 px-8 rounded-lg shadow-lg transition-colors duration-300">
+                        <i class="fab fa-whatsapp mr-2"></i> Pesan via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto animate-on-scroll">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-8 text-center text-blue-800">Tentang <span class="text-blue-500">AFIYAQUA</span></h2>
+                
+                <div class="bg-blue-50 rounded-2xl p-8 md:p-12 shadow-soft">
+                    <div class="flex flex-col md:flex-row items-center mb-8">
+                        <div class="md:w-1/3 mb-6 md:mb-0">
+                            <div class="w-48 h-48 mx-auto rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 flex items-center justify-center">
+                                <i class="fas fa-tint text-white text-7xl"></i>
+                            </div>
+                        </div>
+                        <div class="md:w-2/3 md:pl-10">
+                            <h3 class="text-2xl font-bold mb-4 text-blue-800">Misi Kami</h3>
+                            <p class="text-gray-700 mb-4">
+                                AFIYAQUA didirikan dengan misi memberikan akses air minum berkualitas tinggi kepada masyarakat. Kami percaya bahwa air yang sehat adalah fondasi kehidupan yang berkualitas.
+                            </p>
+                            <p class="text-gray-700">
+                                Dengan teknologi filtrasi terkini dan standar operasional yang ketat, kami berkomitmen untuk menyediakan air minum yang tidak hanya memenuhi standar kesehatan, tetapi juga memberikan rasa segar dan nikmat.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                        <div class="text-center p-6 bg-white rounded-xl">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">2018</div>
+                            <p class="text-gray-600 font-medium">Tahun Berdiri</p>
+                        </div>
+                        
+                        <div class="text-center p-6 bg-white rounded-xl">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">50.000+</div>
+                            <p class="text-gray-600 font-medium">Galon Terjual</p>
+                        </div>
+                        
+                        <div class="text-center p-6 bg-white rounded-xl">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">3 Kota</div>
+                            <p class="text-gray-600 font-medium">Area Layanan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gradient-to-b from-blue-50 to-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4 text-blue-800">Kontak & <span class="text-blue-500">Area Layanan</span></h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Hubungi kami untuk pemesanan atau informasi lebih lanjut tentang produk AFIYAQUA</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="animate-on-scroll">
+                    <div class="bg-white rounded-2xl p-8 shadow-soft mb-8">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-800">Informasi Kontak</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fab fa-whatsapp text-green-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">WhatsApp Order</h4>
+                                    <p class="text-gray-600">0812-3456-7890</p>
+                                    <a href="https://wa.me/6281234567890" target="_blank" class="text-blue-600 font-medium hover:underline inline-block mt-1">
+                                        <i class="fab fa-whatsapp mr-1"></i> Klik untuk chat langsung
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-blue-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Alamat Depot</h4>
+                                    <p class="text-gray-600">Jl. Sehat No. 123, Kel. Segar, Kec. Bersih, Jakarta Selatan 12345</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-clock text-amber-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Jam Operasional</h4>
+                                    <p class="text-gray-600">Senin - Minggu: 06:00 - 22:00 WIB</p>
+                                    <p class="text-gray-600 text-sm">Pengantaran dilakukan setiap hari termasuk hari libur</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-truck text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Area Pengantaran</h4>
+                                    <p class="text-gray-600">Jakarta Selatan, Jakarta Timur, Tangerang Selatan, dan Bekasi Barat</p>
+                                    <p class="text-gray-600 text-sm">Gratis ongkir untuk minimal pembelian 2 galon</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Order Form -->
+                    <div class="bg-white rounded-2xl p-8 shadow-soft">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-800">Pesan Cepat</h3>
+                        <form id="quickOrderForm">
+                            <div class="space-y-4">
+                                <div>
+                                    <label for="customerName" class="block mb-2 font-medium">Nama Lengkap</label>
+                                    <input type="text" id="customerName" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Nama Anda" required>
+                                </div>
+                                
+                                <div>
+                                    <label for="customerPhone" class="block mb-2 font-medium">Nomor WhatsApp</label>
+                                    <input type="tel" id="customerPhone" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="0812-3456-7890" required>
+                                </div>
+                                
+                                <div>
+                                    <label for="orderProduct" class="block mb-2 font-medium">Pilih Produk</label>
+                                    <select id="orderProduct" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                                        <option value="">-- Pilih produk --</option>
+                                        <option value="AFIYAQUA Galon 19L">AFIYAQUA Galon 19L - Rp 25.000</option>
+                                        <option value="AFIYAQUA Botol 600ml">AFIYAQUA Botol 600ml - Rp 5.000</option>
+                                        <option value="AFIYAQUA Dus (12 botol)">AFIYAQUA Dus (12 botol) - Rp 50.000</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label for="orderQuantity" class="block mb-2 font-medium">Jumlah</label>
+                                    <input type="number" id="orderQuantity" min="1" value="1" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                                </div>
+                                
+                                <button type="submit" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg transition-colors duration-300">
+                                    <i class="fab fa-whatsapp mr-2"></i> Kirim Pesanan via WhatsApp
+                                </button>
+                                
+                                <div id="orderSuccess" class="mt-4 p-4 bg-green-100 text-green-800 rounded-lg hidden">
+                                    <i class="fas fa-check-circle mr-2"></i> Form pesanan berhasil dikirim! Kami akan menghubungi Anda via WhatsApp.
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Map & Service Area -->
+                <div class="animate-on-scroll">
+                    <div class="bg-white rounded-2xl p-8 shadow-soft h-full">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-800">Lokasi & Area Layanan</h3>
+                        
+                        <!-- Map Placeholder -->
+                        <div class="rounded-xl overflow-hidden h-96 bg-gradient-to-br from-blue-100 to-cyan-100 relative mb-8">
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-6">
+                                <div class="w-20 h-20 rounded-full bg-blue-600 flex items-center justify-center mb-4">
+                                    <i class="fas fa-map-marker-alt text-white text-3xl"></i>
+                                </div>
+                                <h4 class="text-xl font-bold mb-2 text-blue-800">AFIYAQUA Depot</h4>
+                                <p class="text-center text-gray-700 mb-4">Jl. Sehat No. 123, Jakarta Selatan</p>
+                                <div class="flex space-x-4">
+                                    <div class="bg-white px-4 py-2 rounded-lg shadow-sm">
+                                        <div class="text-blue-600 font-bold">Jakarta</div>
+                                    </div>
+                                    <div class="bg-white px-4 py-2 rounded-lg shadow-sm">
+                                        <div class="text-blue-600 font-bold">Tangerang</div>
+                                    </div>
+                                    <div class="bg-white px-4 py-2 rounded-lg shadow-sm">
+                                        <div class="text-blue-600 font-bold">Bekasi</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm p-3 rounded-lg shadow">
+                                <p class="text-sm font-medium"><i class="fas fa-info-circle text-blue-600 mr-2"></i>Untuk integrasi peta, tambahkan Google Maps API key</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Service Areas -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-4 text-blue-800">Area Layanan Pengantaran</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-blue-50 p-4 rounded-lg">
+                                    <h5 class="font-bold mb-2 text-blue-700">Jakarta Selatan</h5>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• Kebayoran Baru</li>
+                                        <li>• Kebayoran Lama</li>
+                                        <li>• Cilandak</li>
+                                        <li>• Jagakarsa</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-green-50 p-4 rounded-lg">
+                                    <h5 class="font-bold mb-2 text-green-700">Tangerang Selatan</h5>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• Pondok Aren</li>
+                                        <li>• Ciputat</li>
+                                        <li>• Pamulang</li>
+                                        <li>• Serpong</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-cyan-50 p-4 rounded-lg">
+                                    <h5 class="font-bold mb-2 text-cyan-700">Jakarta Timur</h5>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• Cipayung</li>
+                                        <li>• Cakung</li>
+                                        <li>• Kramat Jati</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-amber-50 p-4 rounded-lg">
+                                    <h5 class="font-bold mb-2 text-amber-700">Bekasi Barat</h5>
+                                    <ul class="text-sm text-gray-600 space-y-1">
+                                        <li>• Bintara</li>
+                                        <li>• Jakasampurna</li>
+                                        <li>• Kaliabang</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center mr-3">
+                            <i class="fas fa-tint text-white"></i>
+                        </div>
+                        <a href="#home" class="heading-font text-2xl font-bold text-white">
+                            <span class="text-blue-300">AFIYA</span>QUA
+                        </a>
+                    </div>
+                    <p class="text-blue-200 mb-6">Air murni untuk hidup yang lebih sehat. Menyediakan air minum berkualitas tinggi sejak 2018.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-blue-800 hover:bg-blue-700 flex items-center justify-center transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-blue-800 hover:bg-blue-700 flex items-center justify-center transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/6281234567890" target="_blank" class="w-10 h-10 rounded-full bg-blue-800 hover:bg-blue-700 flex items-center justify-center transition-colors">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Tautan Cepat</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-blue-200 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#products" class="text-blue-200 hover:text-white transition-colors">Produk</a></li>
+                        <li><a href="#features" class="text-blue-200 hover:text-white transition-colors">Keunggulan</a></li>
+                        <li><a href="#certification" class="text-blue-200 hover:text-white transition-colors">Sertifikasi</a></li>
+                        <li><a href="#order" class="text-blue-200 hover:text-white transition-colors">Cara Pesan</a></li>
+                        <li><a href="#contact" class="text-blue-200 hover:text-white transition-colors">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Products -->
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Produk Kami</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#products" class="text-blue-200 hover:text-white transition-colors">AFIYAQUA Galon 19L</a></li>
+                        <li><a href="#products" class="text-blue-200 hover:text-white transition-colors">AFIYAQUA Botol 600ml</a></li>
+                        <li><a href="#products" class="text-blue-200 hover:text-white transition-colors">AFIYAQUA Dus (12 botol)</a></li>
+                        <li><a href="#contact" class="text-blue-200 hover:text-white transition-colors">Paket Langganan</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Hubungi Kami</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fab fa-whatsapp text-green-400 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">WhatsApp</p>
+                                <p class="text-blue-200">0812-3456-7890</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-blue-400 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">Alamat</p>
+                                <p class="text-blue-200">Jl. Sehat No. 123, Jakarta Selatan</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-clock text-amber-400 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">Jam Operasional</p>
+                                <p class="text-blue-200">06:00 - 22:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-10 pt-8 text-center text-blue-300">
+                <p>&copy; 2023 AFIYAQUA. All rights reserved. | Air Murni untuk Hidup yang Lebih Sehat</p>
+                <p class="mt-2 text-sm">Website dibuat dengan <i class="fas fa-heart text-red-400"></i> menggunakan Tailwind CSS</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
